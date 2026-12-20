@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Close All</string>
+    <string name="tile_label">Close all apps</string>
+    <string name="service_summary">Opens Recents and taps Clear all for you.</string>
+    <string name="service_description">When you tap the Close All icon or tile, this app opens your Recents screen and taps its Clear all button. To find that button it can read what is on screen and tap for you, but it only looks when you ask it to. It has no internet access, stores nothing and sends nothing anywhere.</string>
+</resources>
